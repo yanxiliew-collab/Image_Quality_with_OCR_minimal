@@ -1,0 +1,68 @@
+﻿image_id,ground_truth,readability,roi_type,text_direction
+sign_01.png,岔路,CLEAR,SINGLE,V
+sign_02.png,???????IK?????點,PARTIAL,SINGLE,H
+sign_03.png,卓蘭奉天? *,PARTIAL,SINGLE,H
+sign_04.png,,UNREADABLE,SINGLE,H
+sign_05.png,三? Sanyi,PARTIAL,SINGLE,H
+sign_06.png,禁止?車??,PARTIAL,SINGLE,V
+sign_07.png,慢行,CLEAR,SINGLE,V
+sign_08.png,前方有施工車?出入??速慢行,PARTIAL,SINGLE,V
+sign_09.png,前方有施工車輛出入請減速慢行,CLEAR,SINGLE,V
+sign_10.png,中央路*,PARTIAL,SINGLE,V
+sign_11.png,違規取締科技執法,CLEAR,SINGLE,V
+sign_12.png,東中華路,CLEAR,SINGLE,V
+sign_13.png,*新竹Bin*Lu*19安定Anding台南應用科技大學台南市區19CentralTainan*,PARTIAL,COMPOSITE,H
+sign_14.png,?安路三段*,PARTIAL,SINGLE,H
+sign_15.png,特殊時相號誌依?號行駛,PARTIAL,SINGLE,H
+sign_16.png,富國路F*,PARTIAL,SINGLE,H
+sign_17.png,富國路Fu?uo Rd,PARTIAL,SINGLE,H
+sign_18.png,自由三路 自由二路 Zihyou 3rd Rd Zihyou 2nd Rd 新*,PARTIAL,COMPOSITE,MIXED
+sign_19.png,,UNREADABLE,COMPOSITE,MIXED
+sign_20.png,*三路*,PARTIAL,COMPOSITE,MIXED
+sign_21.png,高速公路FREEWAY1 10,CLEAR,SINGLE,H
+sign_22.png,,UNREADABLE,SINGLE,H
+sign_23.png,大有路DayouRd,CLEAR,SINGLE,H
+sign_24.png,禁止15噸以上大貨車左轉,CLEAR,SINGLE,H
+sign_25.png,*二段*巷*洞*,PARTIAL,COMPOSITE,H
+sign_26.png,禁止停車人行道及綠帶,CLEAR,SINGLE,V
+sign_27.png,大雅路DayaRd,CLEAR,SINGLE,H
+sign_28.png,大義路DayiRd,CLEAR,SINGLE,H
+sign_29.png,禁止15噸以上大??左轉,PARTIAL,SINGLE,H
+sign_30.png,大德路DadeRd,CLEAR,SINGLE,H
+sign_31.png,請改道柑園街前方道路封閉,CLEAR,SINGLE,V
+sign_32.png,新北市客家文化園區NewTaipeiCityHakkaM*,PARTIAL,SINGLE,H
+sign_33.png,三鶯交流道3FREEWAY?歌Yingge,PARTIAL,SINGLE,H
+sign_34.png,車輛請減速慢行前方箱涵進出,CLEAR,SINGLE,V
+sign_35.png,大型車併行機慢車勿與,CLEAR,SINGLE,V
+sign_36.png,請於前方路口迴轉往三鶯大橋車輛,CLEAR,SINGLE,V
+sign_37.png,11403211140325道路鉄鋪工程隆思街?線道路路面改善工程,PARTIAL,SINGLE,MIXED
+sign_38.png,檳榔,CLEAR,SINGLE,V
+sign_39.png,請小心駕駛前方黃昏逆光,CLEAR,SINGLE,V
+sign_40.png,大貨車總重20噸以上,CLEAR,SINGLE,V
+sign_41.png,出口專用外二車道,CLEAR,SINGLE,V
+sign_42.png,54鶯歌系統2桃園機場Taoyuan Airport桃園Taoyuan八德,CLEAR,COMPOSITE,MIXED
+sign_43.png,54????出口EXIT,PARTIAL,SINGLE,H
+sign_44.png,11南桃園桃園文中路TaoyuanWenzhongRd.出口2公里EXITkm路況廣播FM 94.3 FM104.9,CLEAR,COMPOSITE,H
+sign_45.png,高鐵站,CLEAR,SINGLE,V
+sign_46.png,31西WEST青埔Qingpu31西WEST蘆竹Luzhu,CLEAR,COMPOSITE,H
+sign_47.png,31青埔替代路線,CLEAR,SINGLE,MIXED
+sign_48.png,匝道限速,CLEAR,SINGLE,V
+sign_49.png,31桃園機場替代路線,CLEAR,SINGLE,MIXED
+sign_50.png,青埔蘆竹QingpuLuzhu,CLEAR,SINGLE,H
+sign_51.png,行駛慢車道右轉車輛,CLEAR,SINGLE,V
+sign_52.png,快車道禁止左右轉宏林街HunglinSt.機慢車兩段左轉慢車道禁止左轉,CLEAR,COMPOSITE,H
+sign_53.png,31南靑路,CLEAR,SINGLE,V
+sign_54.png,行駛快車道左轉車輛,CLEAR,SINGLE,V
+sign_55.png,蘆竹市區CentralLuzhu大華Dahua,CLEAR,SINGLE,H
+sign_56.png,前方道路縮減,CLEAR,SINGLE,H
+sign_57.png,左道縮減,CLEAR,SINGLE,V
+sign_58.png,大型車併行機車嚴禁與,CLEAR,SINGLE,V
+sign_59.png,桃園機場3Taoyuan Airport竹圍Zhuwei5快速公路EXPRESSWAY8,CLEAR,SINGLE,H
+sign_60.png,注意大車,CLEAR,SINGLE,V
+sign_61.png,大園區DayuanDistrict,CLEAR,SINGLE,H
+sign_62.png,請小心行駛前方道路縮減,CLEAR,SINGLE,V
+sign_63.png,菓林左側車道大園右側車道請小心慢行施工車輛進出,CLEAR,COMPOSITE,V
+sign_64.png,工區速限,CLEAR,SINGLE,V
+sign_65.png,大型車併行機車嚴禁與,CLEAR,SINGLE,V
+sign_66.png,菓林左側車道大園右側車道,CLEAR,SINGLE,V
+sign_67.png,請依燈號行駛多時相號誌路口,CLEAR,SINGLE,V

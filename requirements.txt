@@ -1,0 +1,8 @@
+# 和原專案 Image_Quality_with_OCR 相同的版本（建議直接用原專案的 .venv）
+paddlepaddle==3.2.0
+paddleocr==3.7.0
+paddlex==3.7.2
+opencv-contrib-python==4.10.0.84
+numpy==2.3.5
+scipy==1.18.1
+matplotlib==3.11.2
